@@ -1,0 +1,10 @@
+{
+  "name": "vnceremonial2027",
+  "description": "Vietnamese Traditional Ceremonial Offerings 21-Category Quantitative Dataset & 4-Tier VAT (0%/5%/8%/10%) Calculator for 2027",
+  "authors": [
+    "CONG TY TNHH DO CUNG THIEN PHUC"
+  ],
+  "homepage": "https://docungthienphuc.com/",
+  "license": "MIT",
+  "targetType": "library"
+}
